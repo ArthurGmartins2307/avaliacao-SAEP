@@ -1,0 +1,6 @@
+{
+  "name": "Verde Vida — Gestão Veterinária",
+  "description": "Sistema editorial completo para gerenciamento de clínica veterinária: tutores com CPF criptografado (AES-256-GCM), prontuário de pets, agendamentos mensais e conformidade LGPD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
