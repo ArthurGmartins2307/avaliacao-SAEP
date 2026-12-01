@@ -51,5 +51,5 @@ Desenvolvido com o objetivo de aplicar conhecimentos de desenvolvimento web, ban
 
 ## Diagrama de entidade e relacionamento
 
-<img width="848" height="1236" alt="image" src="https://github.com/user-attachments/assets/45cf585a-ab2e-45b5-8922-2f5b6ad7cb7b" />
+<img width="848" height="1079" alt="image" src="https://github.com/user-attachments/assets/45cf585a-ab2e-45b5-8922-2f5b6ad7cb7b" />
 
