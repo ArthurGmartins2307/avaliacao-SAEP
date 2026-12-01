@@ -46,3 +46,5 @@ Desenvolvido com o objetivo de aplicar conhecimentos de desenvolvimento web, ban
 
 ## Comprovação do teste de servidor local
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/cb4ec039-9b98-4147-8d5d-a8b439de3d68" />
+<img width="1919" height="903" alt="image" src="https://github.com/user-attachments/assets/fbe8c5be-2cd6-438b-9ea4-e06216e7a76a" />
+
